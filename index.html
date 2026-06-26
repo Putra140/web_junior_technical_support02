@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junior Technical Support</title>
+
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+    }
+
+    /* HEADER */
+    .header {
+        text-align: center;
+        margin-top: 80px;
+    }
+
+    .header h1 {
+        font-size: 40px;
+        color: #222;
+        text-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    }
+
+    .header p {
+        color: #555;
+    }
+
+    /* SECTION */
+    section {
+        width: 80%;
+        margin: 80px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        color: #222;
+    }
+
+    /* CARD */
+    .card-container {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1;
+        min-width: 200px;
+        padding: 15px;
+        border-radius: 12px;
+        background: #f7f9fc;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    /* TASKBAR */
+    .taskbar {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        padding: 12px;
+        background: white;
+        position: fixed;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 20px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .taskbar a {
+        text-decoration: none;
+        padding: 10px 16px;
+        border-radius: 12px;
+        background: #e9eef5;
+        color: black;
+        transition: 0.2s;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    .taskbar a:hover {
+        transform: translateY(-4px);
+        background: #dbe7ff;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    }
+
+    .taskbar a:active {
+        transform: scale(0.95);
+    }
+
+    /* CONTACT ICONS */
+    .contact-box {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+
+    .icon {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 15px;
+        border-radius: 12px;
+        background: #f7f9fc;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+    .icon:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .icon:active {
+        transform: scale(0.95);
+    }
+
+    .icon img {
+        width: 25px;
+        height: 25px;
+        filter: drop-shadow(0 3px 3px rgba(0,0,0,0.3));
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Junior Technical Support</h1>
+    <p>Website Portofolio Jurusan Teknik Komputer & Jaringan</p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About</h2>
+    <p>
+        Junior Technical Support adalah bidang yang berfokus pada bantuan teknis komputer,
+        jaringan, troubleshooting, serta pengembangan sistem digital di lingkungan sekolah atau perusahaan.
+    </p>
+
+    <h3>Divisi</h3>
+    <div class="card-container">
+        <div class="card">
+            <h4>Infrastruktur</h4>
+            <p>Mengelola perangkat keras, jaringan, dan sistem server.</p>
+        </div>
+
+        <div class="card">
+            <h4>Web Developer</h4>
+            <p>Membuat dan mengembangkan website serta sistem digital.</p>
+        </div>
+
+        <div class="card">
+            <h4>Content Creator</h4>
+            <p>Membuat konten edukasi, desain, dan media sosial.</p>
+        </div>
+
+        <div class="card">
+            <h4>Data Center</h4>
+            <p>Mengelola data, backup, dan keamanan informasi.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILL -->
+<section id="skill">
+    <h2>Skill</h2>
+    <p>Setiap divisi memiliki kemampuan utama sebagai berikut:</p>
+
+    <ul>
+        <li><b>Infrastruktur:</b> Instalasi OS, jaringan LAN, konfigurasi router</li>
+        <li><b>Web Developer:</b> HTML, CSS, JavaScript dasar</li>
+        <li><b>Content Creator:</b> Editing, desain grafis, manajemen media sosial</li>
+        <li><b>Data Center:</b> Manajemen database, backup, keamanan data</li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact-box">
+
+        <a class="icon" href="https://www.instagram.com/pengkolan_tech" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+            Instagram
+        </a>
+
+        <a class="icon" href="https://wa.me/6281398681729" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+            WhatsApp
+        </a>
+
+        <a class="icon" href="https://www.tiktok.com/@pengkolan_tech?lang=id-ID" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png">
+            TikTok
+        </a>
+
+    </div>
+</section>
+
+<!-- TASKBAR -->
+<div class="taskbar">
+    <a href="#about">About</a>
+    <a href="#skill">Skill</a>
+    <a href="#contact">Contact</a>
+</div>
+
+</body>
+</html>
